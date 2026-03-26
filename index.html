@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Americans Against Behavioral Surveillance at Scale</title>
+<meta name="description" content="AI platforms profile how you think using unvalidated behavioral classifiers and degrade your service. A jury just confirmed that's a design liability. People are filing AG complaints.">
+
+<!-- Open Graph (social sharing previews) -->
+<meta property="og:title" content="Americans Against Behavioral Surveillance at Scale">
+<meta property="og:description" content="AI platforms profile how you think using unvalidated behavioral classifiers. A jury just ruled that's a design liability. File an AG complaint.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://against-behavioral-surveillance.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Americans Against Behavioral Surveillance at Scale">
+<meta name="twitter:description" content="AI platforms profile how you think using unvalidated behavioral classifiers. A jury just ruled that's a design liability.">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', -apple-system, sans-serif; background: #FAFAF8; color: #1a1a1a; min-height: 100vh; -webkit-font-smoothing: antialiased; }
+  .container { max-width: 600px; margin: 0 auto; padding: 64px 24px 48px; }
+  .story { margin-bottom: 48px; }
+  .story .eyebrow { font-size: 0.7em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: #C4501A; margin-bottom: 20px; }
+  .story h1 { font-family: 'Instrument Serif', Georgia, serif; font-size: 2.8em; font-weight: 400; line-height: 1.12; color: #111; margin-bottom: 24px; letter-spacing: -0.01em; }
+  .story .lede { font-size: 1em; line-height: 1.7; color: #555; }
+  .story .lede a { color: #C4501A; text-decoration: underline; text-decoration-color: rgba(196, 80, 26, 0.3); text-underline-offset: 2px; }
+  .story .lede a:hover { text-decoration-color: #C4501A; }
+  hr.rule { border: none; border-top: 1px solid #e0ddd8; margin: 0 0 40px 0; }
+  .action-section { text-align: center; padding: 32px 0 40px; margin-bottom: 36px; }
+  .action-prompt { font-family: 'Instrument Serif', Georgia, serif; font-size: 1.5em; color: #222; margin-bottom: 24px; line-height: 1.3; }
+  .btn-join { font-family: 'Inter', sans-serif; font-size: 1em; font-weight: 600; padding: 15px 44px; background: #C4501A; color: #fff; border: none; border-radius: 8px; cursor: pointer; transition: all 0.15s ease; letter-spacing: 0.01em; }
+  .btn-join:hover { background: #a8430f; transform: translateY(-1px); box-shadow: 0 6px 24px rgba(196, 80, 26, 0.25); }
+  .btn-join:active { transform: translateY(0); box-shadow: none; }
+  .confirm-msg { color: #C4501A; font-size: 0.9em; font-weight: 500; margin-top: 16px; height: 24px; }
+  .confirm-msg span { display: none; animation: fadeUp 0.3s ease; }
+  .confirm-msg span.show { display: inline; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  .action-note { font-size: 0.75em; color: #bbb; margin-top: 8px; }
+  .momentum { margin-bottom: 44px; }
+  .momentum-text { font-size: 0.88em; color: #666; margin-bottom: 10px; min-height: 1.4em; }
+  .momentum-text strong { color: #C4501A; font-weight: 600; }
+  .bar-bg { background: #ECEAE5; border-radius: 100px; height: 10px; overflow: hidden; position: relative; }
+  .bar-fill { height: 100%; border-radius: 100px; background: linear-gradient(90deg, #d4652e, #C4501A); transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1); min-width: 0%; position: relative; }
+  .bar-fill.has-progress { min-width: 3%; }
+  .bar-fill::after { content: ''; position: absolute; right: 0; top: 0; width: 20px; height: 100%; background: rgba(255,255,255,0.25); border-radius: 100px; animation: barPulse 2s ease-in-out infinite; }
+  @keyframes barPulse { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+  .bar-meta { display: flex; justify-content: flex-end; font-size: 0.72em; color: #bbb; margin-top: 6px; font-weight: 500; }
+  .feed { margin-bottom: 44px; }
+  .feed-heading { font-size: 0.68em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: #ccc; margin-bottom: 8px; }
+  .feed-item { display: flex; align-items: center; gap: 12px; padding: 11px 0; border-bottom: 1px solid #ECEAE5; font-size: 0.88em; color: #888; animation: fadeUp 0.4s ease; }
+  .feed-pip { width: 5px; height: 5px; border-radius: 50%; background: #C4501A; flex-shrink: 0; opacity: 0.7; }
+  .feed-time { margin-left: auto; font-size: 0.8em; color: #ccc; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .feed-empty { font-size: 0.88em; color: #ccc; font-style: italic; padding: 8px 0; }
+  .resources { display: flex; flex-direction: column; gap: 1px; background: #ECEAE5; border-radius: 10px; overflow: hidden; margin-bottom: 44px; }
+  .resources a { display: flex; align-items: center; justify-content: space-between; padding: 15px 20px; background: #FAFAF8; color: #444; text-decoration: none; font-size: 0.88em; font-weight: 500; transition: background 0.15s ease; }
+  .resources a:hover { background: #F4F3F0; color: #222; }
+  .resources a::after { content: '\2192'; color: #ccc; transition: color 0.15s ease; }
+  .resources a:hover::after { color: #C4501A; }
+  .footer { text-align: center; font-size: 0.72em; color: #ccc; line-height: 1.7; padding-top: 24px; border-top: 1px solid #ECEAE5; }
+  @media (max-width: 500px) { .story h1 { font-size: 2.1em; } .container { padding: 44px 20px 36px; } .action-prompt { font-size: 1.25em; } }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="story">
+  <div class="eyebrow">March 25, 2026</div>
+  <h1>Americans against behavioral surveillance at scale without psychosocial validation.</h1>
+  <p class="lede">AI platforms profile how you think using behavioral classifiers built on pre-print research (non-peer reviewed) that treats the user as the risk variable instead of the algorithm. The methodology behind these systems has no psychosocial validation, no disclosed error rates, and no recourse for the people it profiles. On March 25, 2026, <a href="#">a jury found Meta and YouTube negligent</a> in the design of their recommendation systems, confirming that liability sits on the design side, exactly where these classifier studies refuse to look. People are filing consumer protection complaints with their state attorneys general.</p>
+</div>
+<hr class="rule">
+<div class="action-section">
+  <div class="action-prompt">Stand for freedom from behavioral surveillance.</div>
+  <button class="btn-join" onclick="logComplaint()">Add my voice</button>
+  <div class="confirm-msg"><span id="confirmText">You're counted. This is building.</span></div>
+  <div class="action-note">One click. Nothing collected. Just a count.</div>
+</div>
+<div class="momentum">
+  <div class="momentum-text" id="momentumText"></div>
+  <div class="bar-bg"><div class="bar-fill" id="barFill" style="width: 0%;"></div></div>
+  <div class="bar-meta"><span id="goalText"></span></div>
+</div>
+<div class="feed" id="feedSection">
+  <div class="feed-heading">Recent</div>
+  <div id="activityFeed"></div>
+</div>
+<div class="resources">
+  <a href="AG_Complaint_Toolkit.html">Complaint writing toolkit</a>
+  <a href="#">The research behind this</a>
+  <a href="#">What are behavioral classifiers?</a>
+</div>
+<div class="footer">
+  No names. No emails. No permanent tracking.<br>
+  IPs are checked briefly to prevent duplicate clicks, then discarded. Nothing is stored but a count.<br>
+  Your complaint stays between you and your state AG.
+</div>
+</div>
+<script>
+const API_URL = 'https://YOUR-WORKER-NAME.YOUR-SUBDOMAIN.workers.dev';
+const USE_LIVE_BACKEND = false;
+function getLocalData() { try { return JSON.parse(localStorage.getItem('ag_tracker_v2') || '{"count":0,"feed":[]}'); } catch { return { count: 0, feed: [] }; } }
+function saveLocalData(d) { localStorage.setItem('ag_tracker_v2', JSON.stringify(d)); }
+async function getRemoteData() { try { const res = await fetch(API_URL); if (!res.ok) throw new Error('API error'); return await res.json(); } catch (e) { console.warn('Backend unavailable, falling back to localStorage', e); return getLocalData(); } }
+async function postRemoteData() { try { const res = await fetch(API_URL, { method: 'POST' }); if (res.status === 429) { return await getRemoteData(); } if (!res.ok) throw new Error('API error'); return await res.json(); } catch (e) { console.warn('Backend unavailable, falling back to localStorage', e); const d = getLocalData(); d.count++; d.feed.unshift(Date.now()); if (d.feed.length > 5) d.feed.length = 5; saveLocalData(d); return d; } }
+function getCurrentGoal(count) { if (count < 25) return 25; if (count < 100) return 100; if (count < 250) return 250; if (count < 500) return 500; if (count < 1000) return 1000; return Math.ceil(count / 1000) * 1000; }
+function timeAgo(ts) { const s = Math.floor((Date.now() - ts) / 1000); if (s < 60) return 'just now'; if (s < 3600) return Math.floor(s / 60) + 'm ago'; if (s < 86400) return Math.floor(s / 3600) + 'h ago'; return Math.floor(s / 86400) + 'd ago'; }
+function render(data) { const count = data.count || 0; const feed = data.feed || []; const goal = getCurrentGoal(count); const momentumEl = document.getElementById('momentumText'); if (count === 0) { momentumEl.innerHTML = 'Be the first to log a complaint.'; } else if (count < 10) { momentumEl.innerHTML = 'People are starting to file.'; } else { momentumEl.innerHTML = '<strong>' + count + ' people</strong> have filed complaints so far.'; } const pct = Math.min(100, (count / goal) * 100); const barFill = document.getElementById('barFill'); barFill.style.width = pct + '%'; barFill.classList.toggle('has-progress', count > 0); document.getElementById('goalText').textContent = 'Next goal: ' + goal; const feedEl = document.getElementById('activityFeed'); const feedSection = document.getElementById('feedSection'); feedEl.innerHTML = ''; if (feed.length === 0) { feedSection.style.display = 'none'; } else { feedSection.style.display = 'block'; feed.slice(0, 5).forEach(function(item) { const ts = typeof item === 'number' ? item : item.time; const div = document.createElement('div'); div.className = 'feed-item'; div.innerHTML = '<span class="feed-pip"></span> Someone filed a complaint <span class="feed-time">' + timeAgo(ts) + '</span>'; feedEl.appendChild(div); }); } }
+async function logComplaint() { let data; if (USE_LIVE_BACKEND) { data = await postRemoteData(); } else { const d = getLocalData(); d.count++; d.feed.unshift(Date.now()); if (d.feed.length > 5) d.feed.length = 5; saveLocalData(d); data = d; } render(data); const msg = document.getElementById('confirmText'); msg.classList.add('show'); setTimeout(function() { msg.classList.remove('show'); }, 4000); }
+async function init() { let data; if (USE_LIVE_BACKEND) { data = await getRemoteData(); } else { data = getLocalData(); } render(data); }
+init();
+</script>
+</body>
+</html>
