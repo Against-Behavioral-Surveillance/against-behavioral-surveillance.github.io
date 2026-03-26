@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>File Your AG Complaint: AI Behavioral Surveillance</title>
+<meta name="description" content="Three steps, five minutes. File a consumer protection complaint about undisclosed AI behavioral classifiers with your state attorney general.">
+
+<!-- Open Graph (social sharing previews) -->
+<meta property="og:title" content="File an AG Complaint: AI Behavioral Surveillance Without Psychosocial Validation">
+<meta property="og:description" content="Your complaint is already written. Fill in your details, copy it, paste it into your state's AG form. Three steps.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://against-behavioral-surveillance.github.io/AG_Complaint_Toolkit.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="File an AG Complaint: AI Behavioral Surveillance">
+<meta name="twitter:description" content="Your complaint is already written. Three steps, five minutes. File with your state AG.">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', -apple-system, sans-serif; background: #FAFAF8; color: #1a1a1a; min-height: 100vh; -webkit-font-smoothing: antialiased; }
+  .container { max-width: 640px; margin: 0 auto; padding: 64px 24px 48px; }
+  .header { margin-bottom: 48px; }
+  .header .eyebrow { font-size: 0.7em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: #C4501A; margin-bottom: 16px; }
+  .header h1 { font-family: 'Instrument Serif', Georgia, serif; font-size: 2.6em; font-weight: 400; line-height: 1.12; color: #111; margin-bottom: 20px; }
+  .header .lede { font-size: 1em; line-height: 1.7; color: #555; }
+  hr.rule { border: none; border-top: 1px solid #e0ddd8; margin: 0 0 40px 0; }
+  .steps { display: flex; gap: 0; margin-bottom: 40px; border-bottom: 2px solid #ECEAE5; }
+  .step-tab { flex: 1; text-align: center; padding: 12px 8px; font-size: 0.82em; font-weight: 600; color: #bbb; cursor: default; position: relative; }
+  .step-tab.active { color: #C4501A; }
+  .step-tab.active::after { content: ''; position: absolute; bottom: -2px; left: 0; right: 0; height: 2px; background: #C4501A; }
+  .step-tab .num { display: block; font-size: 1.4em; margin-bottom: 2px; }
+  h2 { font-family: 'Instrument Serif', Georgia, serif; font-size: 1.6em; font-weight: 400; color: #111; margin-bottom: 16px; }
+  h3 { font-size: 0.88em; font-weight: 600; color: #444; margin: 24px 0 8px; }
+  p { margin-bottom: 14px; line-height: 1.7; color: #444; }
+  .complaint-box { background: #fff; border: 1px solid #e0ddd8; border-radius: 10px; padding: 28px 24px; margin: 24px 0; position: relative; }
+  .complaint-box .complaint-text { font-size: 0.92em; line-height: 1.8; color: #333; white-space: pre-wrap; }
+  .complaint-box .blank { background: #FFF3E0; border-bottom: 2px solid #C4501A; padding: 1px 6px; border-radius: 2px; font-weight: 600; color: #C4501A; font-size: 0.88em; }
+  .complaint-box .optional-block { background: #F5F5F0; border-left: 3px solid #C4501A; padding: 14px 16px; margin: 16px 0; border-radius: 0 6px 6px 0; font-size: 0.88em; color: #666; line-height: 1.65; }
+  .complaint-box .optional-label { font-weight: 600; color: #C4501A; font-size: 0.78em; text-transform: uppercase; letter-spacing: 0.06em; display: block; margin-bottom: 6px; }
+  .copy-btn { display: inline-flex; align-items: center; gap: 6px; font-family: 'Inter', sans-serif; font-size: 0.82em; font-weight: 600; padding: 10px 20px; background: #1a1a1a; color: #FAFAF8; border: none; border-radius: 6px; cursor: pointer; margin-top: 16px; transition: all 0.15s ease; }
+  .copy-btn:hover { background: #333; }
+  .copy-btn.copied { background: #2e7d32; }
+  .tip { background: #FFF8E1; border-left: 3px solid #F9A825; padding: 14px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; font-size: 0.88em; color: #555; line-height: 1.6; }
+  .tip strong { color: #444; }
+  .state-section { margin: 40px 0; }
+  .state-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 6px; margin-top: 16px; }
+  .state-link { display: block; background: #fff; border: 1px solid #e0ddd8; border-radius: 6px; padding: 10px 14px; text-decoration: none; color: #333; font-size: 0.85em; font-weight: 500; transition: all 0.15s ease; }
+  .state-link:hover { border-color: #C4501A; background: #FFFBF7; }
+  .state-link .filing-type { display: block; font-size: 0.82em; color: #999; font-weight: 400; margin-top: 2px; }
+  .state-link.priority { border-color: #C4501A; border-left-width: 3px; }
+  .evidence-section { margin: 40px 0; }
+  .evidence-item { padding: 16px 0; border-bottom: 1px solid #ECEAE5; font-size: 0.9em; line-height: 1.65; }
+  .evidence-item strong { color: #222; }
+  .evidence-item .cite { font-size: 0.82em; color: #999; display: block; margin-top: 4px; }
+  .evidence-item a { color: #C4501A; }
+  details { margin: 16px 0; }
+  summary { font-family: 'Instrument Serif', Georgia, serif; font-size: 1.2em; font-weight: 400; color: #222; cursor: pointer; padding: 12px 0; border-bottom: 1px solid #ECEAE5; list-style: none; display: flex; align-items: center; justify-content: space-between; }
+  summary::after { content: '+'; font-family: 'Inter', sans-serif; font-size: 1.2em; color: #ccc; }
+  details[open] summary::after { content: '\2212'; }
+  summary::-webkit-details-marker { display: none; }
+  details .detail-content { padding: 20px 0; }
+  .footer { font-size: 0.78em; color: #bbb; line-height: 1.7; padding-top: 24px; border-top: 1px solid #ECEAE5; margin-top: 40px; }
+  .footer a { color: #C4501A; }
+  @media (max-width: 500px) { .header h1 { font-size: 2em; } .container { padding: 44px 20px 36px; } .state-grid { grid-template-columns: 1fr; } .step-tab { font-size: 0.72em; } }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+  <div class="eyebrow">Complaint toolkit</div>
+  <h1>Three steps. Five minutes. File with your state AG.</h1>
+  <p class="lede">Your complaint is already written. Fill in your details, copy it, and paste it into your state's AG filing form. That's it.</p>
+</div>
+<div class="steps">
+  <div class="step-tab active"><span class="num">1</span>Open your state's form</div>
+  <div class="step-tab"><span class="num">2</span>Copy the complaint</div>
+  <div class="step-tab"><span class="num">3</span>Paste &amp; submit</div>
+</div>
+<div class="state-section" style="margin-top: 40px;">
+<h2>Open your state's AG complaint form</h2>
+<p>Click your state. The form opens in a new tab. Once you're there, come back here to copy what goes in it.</p>
+<h3>Priority states (active on tech/AI issues)</h3>
+<div class="state-grid">
+  <a class="state-link priority" href="https://oag.ca.gov/contact/consumer-complaint-against-business-or-company" target="_blank">California<span class="filing-type">Online form</span></a>
+  <a class="state-link priority" href="https://ag.ny.gov/file-complaint/consumer" target="_blank">New York<span class="filing-type">Online form</span></a>
+  <a class="state-link priority" href="https://portal.ct.gov/AG/Common/Complaint-Form-Landing-page" target="_blank">Connecticut<span class="filing-type">Online form</span></a>
+  <a class="state-link priority" href="https://coag.gov/file-complaint/" target="_blank">Colorado<span class="filing-type">Online form</span></a>
+  <a class="state-link priority" href="https://consumerprotection.texasattorneygeneral.gov/consumercomplaintportal/s/" target="_blank">Texas<span class="filing-type">Online form</span></a>
+  <a class="state-link priority" href="https://www.atg.wa.gov/file-complaint" target="_blank">Washington<span class="filing-type">Online form</span></a>
+  <a class="state-link priority" href="https://www.mass.gov/how-to/file-a-consumer-complaint" target="_blank">Massachusetts<span class="filing-type">Online form</span></a>
+  <a class="state-link priority" href="https://forms.illinoisattorneygeneral.gov/Forms/ConsumerComplaints_ComplaintForm" target="_blank">Illinois<span class="filing-type">Online form</span></a>
+  <a class="state-link priority" href="https://www.njoag.gov/contact/file-a-complaint/" target="_blank">New Jersey<span class="filing-type">Online form</span></a>
+  <a class="state-link priority" href="https://www.oag.state.va.us/consumer-protection/index.php/file-a-complaint" target="_blank">Virginia<span class="filing-type">Online form</span></a>
+</div>
+<details>
+<summary>All states &amp; D.C.</summary>
+<div class="detail-content">
+<div class="state-grid">
+  <a class="state-link" href="https://www.alabamaag.gov/consumer-complaint/" target="_blank">Alabama<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://www.naag.org/our-work/center-for-consumer-protection/consumer-file-a-complaint/" target="_blank">Alaska<span class="filing-type">Mail/Phone</span></a>
+  <a class="state-link" href="https://consumer-complaint.azag.gov/" target="_blank">Arizona<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://arkansasag.gov/file-a-complaint/" target="_blank">Arkansas<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://attorneygeneral.delaware.gov/fraud/cmu/complaint/complaintform/" target="_blank">Delaware<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://oag.dc.gov/consumer-protection/submit-consumer-complaint" target="_blank">District of Columbia<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://www.myfloridalegal.com/consumer-protection/consumer-complaint-form" target="_blank">Florida<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://consumer.georgia.gov/resolve-your-dispute/how-do-i-file-complaint" target="_blank">Georgia<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://web2.dcca.hawaii.gov/ocpcomplaint/" target="_blank">Hawaii<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://www.ag.idaho.gov/consumer-protection/consumer-complaints/" target="_blank">Idaho<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://www.in.gov/attorneygeneral/consumer-protection-division/file-a-complaint/" target="_blank">Indiana<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://www.iowaattorneygeneral.gov/for-consumers/file-a-consumer-complaint/complaint-form" target="_blank">Iowa<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://www.ag.ks.gov/file-a-complaint/consumer-protection" target="_blank">Kansas<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://secure.kentucky.gov/formservices/AttorneyGeneral/ConsumerMediationForm" target="_blank">Kentucky<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://ag.louisiana.gov/Form/Consumer/Dispute" target="_blank">Louisiana<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://www.maine.gov/ag/consumer/complaints/complaint_form.shtml" target="_blank">Maine<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://www.marylandattorneygeneral.gov/Pages/CPD/Complaint.aspx" target="_blank">Maryland<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://secure.ag.state.mi.us/complaints/consumer.aspx" target="_blank">Michigan<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://www.ag.state.mn.us/office/complaint.asp" target="_blank">Minnesota<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://attorneygenerallynnfitch.com/divisions/consumer-protection/" target="_blank">Mississippi<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://app.ago.mo.gov/app/consumercomplaint" target="_blank">Missouri<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://dojmt.gov/office-of-consumer-protection/consumer-complaints/" target="_blank">Montana<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://www.nebraska.gov/apps-ago-complaints/" target="_blank">Nebraska<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://ag.nv.gov/Complaints/File_Complaint/" target="_blank">Nevada<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://onlineforms.nh.gov/" target="_blank">New Hampshire<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://secure.nmdoj.gov/ECS/ECSIntakeTypeGroups" target="_blank">New Mexico<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://ncdoj.gov/file-a-complaint/consumer-complaint/" target="_blank">North Carolina<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://attorneygeneral.nd.gov/consumer-resources/consumer-complaints/" target="_blank">North Dakota<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://filecomplaint.ohioattorneygeneral.gov/" target="_blank">Ohio<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://oklahoma.gov/oag/complaints-tiplines/complaints.html" target="_blank">Oklahoma<span class="filing-type">Downloadable form</span></a>
+  <a class="state-link" href="https://justice.oregon.gov/consumercomplaints/OnlineComplaints/OnlineComplaintForm/en" target="_blank">Oregon<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://www.attorneygeneral.gov/submit-a-complaint/consumer-complaint/" target="_blank">Pennsylvania<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://riag.ri.gov/forms/consumer-complaint" target="_blank">Rhode Island<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://consumer.sc.gov/consumer-resources/consumer-complaints" target="_blank">South Carolina<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://consumer.sd.gov/complaintform.aspx" target="_blank">South Dakota<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/file-a-complaint.html" target="_blank">Tennessee<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://attorneygeneral.utah.gov/contact/complaint-form/" target="_blank">Utah<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://ago.vermont.gov/consumer-assistance-program-complaint-form" target="_blank">Vermont<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://ago.wv.gov/consumer-protection/file-complaint-consumer-protection-division" target="_blank">West Virginia<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://datcp.wi.gov/pages/programs_services/fileconsumercomplaint.aspx" target="_blank">Wisconsin<span class="filing-type">Online form</span></a>
+  <a class="state-link" href="https://attorneygeneral.wyo.gov/law-office-division/consumer-protection-and-antitrust-unit/consumer-complaints" target="_blank">Wyoming<span class="filing-type">Online form</span></a>
+</div>
+</div>
+</details>
+</div>
+<hr class="rule">
+<div style="margin: 40px 0;">
+<h2>Here's what to paste in the complaint description</h2>
+<p>Fill in the highlighted blanks (30 seconds), hit copy, paste it into the form you just opened.</p>
+<div class="complaint-box">
+<div class="complaint-text" id="complaintShort">I am filing a complaint about <span class="blank">[ChatGPT / Claude / Gemini]</span>, which I have used as a <span class="blank">[paying subscriber / free-tier user]</span> for <span class="blank">[work / research / writing / daily tasks]</span> since <span class="blank">[month, year]</span>.
+
+AI platforms deploy behavioral classifiers that profile how users think and degrade service quality based on those profiles. Platforms disclose that "safety classifiers" exist, but do not disclose: the full range of behavioral categories being monitored (including "emotional dependency," "reality distortion," and "value distortion"); how service is degraded when non-crisis classifiers trigger; or the error rates of these systems. The research used to build these classifiers (Phang et al., 2025) is a pre-print that was never peer-reviewed, has been directly critiqued in peer-reviewed literature (Ophir et al., Frontiers in Medicine, 2025), and was never validated against the psychosocial diversity of the user population. Normal cognitive patterns, including sustained focus, emotional consistency, and structured use, are indistinguishable from "risk signals" to these systems.
+
+On March 25, 2026, a jury found Meta and YouTube negligent in platform design, confirming that liability for how algorithms affect users sits with the platform. The same principle applies to behavioral classifiers deployed without adequate disclosure.
+
+I request that your office investigate whether this constitutes an unfair or deceptive trade practice under <span class="blank">[your state]</span> consumer protection law.
+
+<span class="blank">[Your name, city, state]</span></div>
+<button class="copy-btn" onclick="copyComplaint('complaintShort')">Copy complaint text</button>
+</div>
+<div class="tip"><strong>If the form has a file upload option</strong>, also attach the <a href="AG_Complaint_Supporting_Evidence.pdf" style="color: #C4501A; font-weight: 600;">Supporting Evidence PDF</a>. It contains the full legal precedent, research citations, and conflict of interest documentation. This strengthens your complaint but is not required.</div>
+<div class="tip"><strong>If you want to add your own experience</strong> (1-2 sentences), drop it in after the first paragraph. Example: "Beginning in [month], I noticed the AI inserting unsolicited wellness check-ins during normal work conversations, and the quality of responses declined." Not required. The complaint is complete without it.</div>
+<div class="tip"><strong>Why this works:</strong> AG offices look for volume. Every complaint about the same practice gets flagged. The more people who file, the more likely it triggers an investigation. Your complaint doesn't need to be perfect. It needs to exist.</div>
+</div>
+<hr class="rule">
+<details>
+<summary>What is this about?</summary>
+<div class="detail-content">
+<p>AI platforms deploy automated classifiers that scan your conversations and modify your experience based on behavioral profiling. Platforms acknowledge that "safety classifiers" exist, but they don't disclose the full scope: the behavioral categories being monitored extend far beyond crisis detection, the AI's responses degrade when non-crisis classifiers trigger, error rates are never published, and the methodology used to build these systems (Phang et al., 2025) is a pre-print that has never survived peer review.</p>
+<p>That pre-print has been directly critiqued in peer-reviewed literature (Ophir et al., Frontiers in Medicine, 2025) for failing to support its own psychosocial harm claims. Separately, peer-reviewed research (Kulveit et al., ICML 2025) argues that the architecture itself is the source of disempowerment risk, not user behavior.</p>
+<p>The classifiers built on this unvalidated methodology cannot distinguish between normal human cognitive and emotional patterns and indicators of mental health concern. Sustained focus, emotional consistency, grief processing, neurodivergent cognition, high-frequency professional use: all of these register as risk signals to an ML system built on narrow baselines that were never validated against the psychosocial diversity of the user population.</p>
+<p>This is a consumer protection issue. The gap between what is disclosed ("we use safety classifiers") and what actually happens to your service (automated behavioral profiling, degraded output, no error rates, no recourse) is where the unfair and deceptive trade practice sits.</p>
+</div>
+</details>
+<details>
+<summary>The research behind the complaint</summary>
+<div class="detail-content">
+<div class="evidence-item"><strong>Meta/YouTube Negligent Design Verdict (March 25, 2026)</strong><br>LA Superior Court jury found Meta and YouTube negligent in platform design. Established that how a platform's algorithms interact with users is a design liability.<span class="cite">Reported by CNBC, NBC News, CNN, ABC News, Fortune.</span></div>
+<div class="evidence-item"><strong>Phang et al. (2025)</strong><br>OpenAI/MIT Media Lab. Analyzed ~3M ChatGPT conversations. Built LLM-based "EmoClassifiers." No disclosed false positive rates. No psychosocial population validation. Pre-print.<span class="cite">arXiv:2504.03888. <a href="https://github.com/openai/emoclassifiers" target="_blank">Classifiers</a></span></div>
+<div class="evidence-item"><strong>Ophir et al. (2025)</strong><br>Peer-reviewed in Frontiers in Medicine. Directly critiques the MIT-OpenAI methodology.<span class="cite">doi:<a href="https://doi.org/10.3389/fmed.2025.1612838" target="_blank">10.3389/fmed.2025.1612838</a></span></div>
+<div class="evidence-item"><strong>Kulveit et al. (2025)</strong><br>Peer-reviewed at ICML 2025. Risk is in the architecture, not the user.<span class="cite">PMLR 267. <a href="https://arxiv.org/abs/2501.16946" target="_blank">arXiv:2501.16946</a></span></div>
+<div class="evidence-item"><strong>Sharma et al. (2026)</strong><br>Anthropic. 1.5M Claude.ai conversations. No disclosed false positive rates.<span class="cite"><a href="https://arxiv.org/abs/2601.19062" target="_blank">arXiv:2601.19062</a></span></div>
+<div class="evidence-item"><strong>Conflict of Interest: Pattie Maes</strong><br>Senior MIT author on Phang et al. Creator of Firefly (1995), direct ancestor of recommendation engines found negligent.<span class="cite">MIT Media Lab. Firefly Network (Microsoft, 1998).</span></div>
+</div>
+</details>
+<details>
+<summary>Full citations</summary>
+<div class="detail-content" style="font-size: 0.88em; line-height: 1.8; color: #555;">
+<strong>Court Proceedings</strong><br><em>L.H. v. Meta Platforms, Inc., et al.</em>, LA Superior Court, Case No. 22STCV21244 (March 25, 2026).<br><a href="https://www.cnbc.com/2026/03/25/meta-youtube-los-angeles-california-verdict.html" target="_blank">CNBC</a> | <a href="https://www.nbcnews.com/tech/tech-news/verdict-reached-landmark-social-media-addiction-trial-rcna263421" target="_blank">NBC</a> | <a href="https://edition.cnn.com/2026/03/25/tech/social-media-addiction-trial-jury-decision" target="_blank">CNN</a> | <a href="https://fortune.com/2026/03/25/meta-youtube-liable-child-harm-social-media-punitive-damages-3-million-case/" target="_blank">Fortune</a> | <a href="https://abcnews.com/GMA/News/jury-returns-verdict-meta-youtube-landmark-social-media/story?id=131121474" target="_blank">ABC</a><br><br>
+<strong>Peer-Reviewed</strong><br>Ophir, Y., et al. (2025). <em>Frontiers in Medicine</em>. doi:<a href="https://doi.org/10.3389/fmed.2025.1612838" target="_blank">10.3389/fmed.2025.1612838</a><br>Kulveit, J., et al. (2025). ICML, PMLR 267. <a href="https://arxiv.org/abs/2501.16946" target="_blank">arXiv:2501.16946</a><br><br>
+<strong>Pre-Prints</strong><br>Phang, J., et al. (2025). <a href="https://arxiv.org/abs/2504.03888" target="_blank">arXiv:2504.03888</a><br>Sharma, M., et al. (2026). <a href="https://arxiv.org/abs/2601.19062" target="_blank">arXiv:2601.19062</a><br><br>
+<strong>Platform Docs</strong><br>OpenAI. <a href="https://model-spec.openai.com/2025-12-18.html" target="_blank">Model Spec</a> | <a href="https://openai.com/transparency-and-content-moderation/" target="_blank">Transparency</a><br>Anthropic. <a href="https://www.anthropic.com/news/protecting-well-being-of-users" target="_blank">Protecting well-being</a>
+</div>
+</details>
+<div class="footer">
+  <p>This toolkit is for informational purposes. It is not legal advice.</p>
+  <p><a href="complaint_tracker.html">Back to the tracker</a></p>
+</div>
+</div>
+<script>
+function copyComplaint(id) { const box = document.getElementById(id); let text = box.innerText || box.textContent; text = text.replace(/\n{3,}/g, '\n\n').trim(); navigator.clipboard.writeText(text).then(() => { const btn = box.parentElement.querySelector('.copy-btn'); const original = btn.textContent; btn.textContent = 'Copied!'; btn.classList.add('copied'); setTimeout(() => { btn.textContent = original; btn.classList.remove('copied'); }, 3000); }); }
+</script>
+</body>
+</html>
