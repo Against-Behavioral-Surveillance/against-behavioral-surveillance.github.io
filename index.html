@@ -10,102 +10,551 @@
 <meta property="og:title" content="Americans Against Behavioral Surveillance at Scale">
 <meta property="og:description" content="AI platforms profile how you think using unvalidated behavioral classifiers. A jury just ruled that's a design liability. File an AG complaint.">
 <meta property="og:type" content="website">
+<!-- UPDATE THIS with your actual URL after deployment -->
 <meta property="og:url" content="https://against-behavioral-surveillance.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Americans Against Behavioral Surveillance at Scale">
 <meta name="twitter:description" content="AI platforms profile how you think using unvalidated behavioral classifiers. A jury just ruled that's a design liability.">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600;700&display=swap');
+
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: 'Inter', -apple-system, sans-serif; background: #FAFAF8; color: #1a1a1a; min-height: 100vh; -webkit-font-smoothing: antialiased; }
-  .container { max-width: 600px; margin: 0 auto; padding: 64px 24px 48px; }
-  .story { margin-bottom: 48px; }
-  .story .eyebrow { font-size: 0.7em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: #C4501A; margin-bottom: 20px; }
-  .story h1 { font-family: 'Instrument Serif', Georgia, serif; font-size: 2.8em; font-weight: 400; line-height: 1.12; color: #111; margin-bottom: 24px; letter-spacing: -0.01em; }
-  .story .lede { font-size: 1em; line-height: 1.7; color: #555; }
-  .story .lede a { color: #C4501A; text-decoration: underline; text-decoration-color: rgba(196, 80, 26, 0.3); text-underline-offset: 2px; }
+
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: #FAFAF8;
+    color: #1a1a1a;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 64px 24px 48px;
+  }
+
+  /* -- STORY SECTION -- */
+  .story {
+    margin-bottom: 48px;
+  }
+  .story .eyebrow {
+    font-size: 0.7em;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #C4501A;
+    margin-bottom: 20px;
+  }
+  .story h1 {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: 2.8em;
+    font-weight: 400;
+    line-height: 1.12;
+    color: #111;
+    margin-bottom: 24px;
+    letter-spacing: -0.01em;
+  }
+  .story .lede {
+    font-size: 1em;
+    line-height: 1.7;
+    color: #555;
+  }
+  .story .lede a {
+    color: #C4501A;
+    text-decoration: underline;
+    text-decoration-color: rgba(196, 80, 26, 0.3);
+    text-underline-offset: 2px;
+  }
   .story .lede a:hover { text-decoration-color: #C4501A; }
-  hr.rule { border: none; border-top: 1px solid #e0ddd8; margin: 0 0 40px 0; }
-  .action-section { text-align: center; padding: 32px 0 40px; margin-bottom: 36px; }
-  .action-prompt { font-family: 'Instrument Serif', Georgia, serif; font-size: 1.5em; color: #222; margin-bottom: 24px; line-height: 1.3; }
-  .btn-join { font-family: 'Inter', sans-serif; font-size: 1em; font-weight: 600; padding: 15px 44px; background: #C4501A; color: #fff; border: none; border-radius: 8px; cursor: pointer; transition: all 0.15s ease; letter-spacing: 0.01em; }
-  .btn-join:hover { background: #a8430f; transform: translateY(-1px); box-shadow: 0 6px 24px rgba(196, 80, 26, 0.25); }
+
+  hr.rule {
+    border: none;
+    border-top: 1px solid #e0ddd8;
+    margin: 0 0 40px 0;
+  }
+
+  /* -- ACTION SECTION -- */
+  .action-section {
+    text-align: center;
+    padding: 32px 0 40px;
+    margin-bottom: 36px;
+  }
+  .action-prompt {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: 1.5em;
+    color: #222;
+    margin-bottom: 24px;
+    line-height: 1.3;
+  }
+  .btn-join {
+    font-family: 'Inter', sans-serif;
+    font-size: 1em;
+    font-weight: 600;
+    padding: 15px 44px;
+    background: #C4501A;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    letter-spacing: 0.01em;
+  }
+  .btn-join:hover {
+    background: #a8430f;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 24px rgba(196, 80, 26, 0.25);
+  }
   .btn-join:active { transform: translateY(0); box-shadow: none; }
-  .confirm-msg { color: #C4501A; font-size: 0.9em; font-weight: 500; margin-top: 16px; height: 24px; }
-  .confirm-msg span { display: none; animation: fadeUp 0.3s ease; }
+
+  .confirm-msg {
+    color: #C4501A;
+    font-size: 0.9em;
+    font-weight: 500;
+    margin-top: 16px;
+    height: 24px;
+  }
+  .confirm-msg span {
+    display: none;
+    animation: fadeUp 0.3s ease;
+  }
   .confirm-msg span.show { display: inline; }
-  @keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
-  .action-note { font-size: 0.75em; color: #bbb; margin-top: 8px; }
-  .momentum { margin-bottom: 44px; }
-  .momentum-text { font-size: 0.88em; color: #666; margin-bottom: 10px; min-height: 1.4em; }
-  .momentum-text strong { color: #C4501A; font-weight: 600; }
-  .bar-bg { background: #ECEAE5; border-radius: 100px; height: 10px; overflow: hidden; position: relative; }
-  .bar-fill { height: 100%; border-radius: 100px; background: linear-gradient(90deg, #d4652e, #C4501A); transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1); min-width: 0%; position: relative; }
-  .bar-fill.has-progress { min-width: 3%; }
-  .bar-fill::after { content: ''; position: absolute; right: 0; top: 0; width: 20px; height: 100%; background: rgba(255,255,255,0.25); border-radius: 100px; animation: barPulse 2s ease-in-out infinite; }
-  @keyframes barPulse { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
-  .bar-meta { display: flex; justify-content: flex-end; font-size: 0.72em; color: #bbb; margin-top: 6px; font-weight: 500; }
-  .feed { margin-bottom: 44px; }
-  .feed-heading { font-size: 0.68em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: #ccc; margin-bottom: 8px; }
-  .feed-item { display: flex; align-items: center; gap: 12px; padding: 11px 0; border-bottom: 1px solid #ECEAE5; font-size: 0.88em; color: #888; animation: fadeUp 0.4s ease; }
-  .feed-pip { width: 5px; height: 5px; border-radius: 50%; background: #C4501A; flex-shrink: 0; opacity: 0.7; }
-  .feed-time { margin-left: auto; font-size: 0.8em; color: #ccc; white-space: nowrap; font-variant-numeric: tabular-nums; }
-  .feed-empty { font-size: 0.88em; color: #ccc; font-style: italic; padding: 8px 0; }
-  .resources { display: flex; flex-direction: column; gap: 1px; background: #ECEAE5; border-radius: 10px; overflow: hidden; margin-bottom: 44px; }
-  .resources a { display: flex; align-items: center; justify-content: space-between; padding: 15px 20px; background: #FAFAF8; color: #444; text-decoration: none; font-size: 0.88em; font-weight: 500; transition: background 0.15s ease; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .action-note {
+    font-size: 0.75em;
+    color: #bbb;
+    margin-top: 8px;
+  }
+
+  /* -- MOMENTUM BAR -- */
+  .momentum {
+    margin-bottom: 44px;
+  }
+  .momentum-text {
+    font-size: 0.88em;
+    color: #666;
+    margin-bottom: 10px;
+    min-height: 1.4em;
+  }
+  .momentum-text strong {
+    color: #C4501A;
+    font-weight: 600;
+  }
+  .bar-bg {
+    background: #ECEAE5;
+    border-radius: 100px;
+    height: 10px;
+    overflow: hidden;
+    position: relative;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 100px;
+    background: linear-gradient(90deg, #d4652e, #C4501A);
+    transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    min-width: 0%;
+    position: relative;
+  }
+  .bar-fill.has-progress {
+    min-width: 3%;
+  }
+  /* Subtle pulse on the leading edge */
+  .bar-fill::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 20px;
+    height: 100%;
+    background: rgba(255,255,255,0.25);
+    border-radius: 100px;
+    animation: barPulse 2s ease-in-out infinite;
+  }
+  @keyframes barPulse {
+    0%, 100% { opacity: 0; }
+    50% { opacity: 1; }
+  }
+  .bar-meta {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 0.72em;
+    color: #bbb;
+    margin-top: 6px;
+    font-weight: 500;
+  }
+
+  /* -- ACTIVITY FEED -- */
+  .feed {
+    margin-bottom: 44px;
+  }
+  .feed-heading {
+    font-size: 0.68em;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #ccc;
+    margin-bottom: 8px;
+  }
+  .feed-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 0;
+    border-bottom: 1px solid #ECEAE5;
+    font-size: 0.88em;
+    color: #888;
+    animation: fadeUp 0.4s ease;
+  }
+  .feed-pip {
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: #C4501A;
+    flex-shrink: 0;
+    opacity: 0.7;
+  }
+  .feed-time {
+    margin-left: auto;
+    font-size: 0.8em;
+    color: #ccc;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .feed-empty {
+    font-size: 0.88em;
+    color: #ccc;
+    font-style: italic;
+    padding: 8px 0;
+  }
+
+  /* -- RESOURCES -- */
+  .resources {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    background: #ECEAE5;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 44px;
+  }
+  .resources a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    background: #FAFAF8;
+    color: #444;
+    text-decoration: none;
+    font-size: 0.88em;
+    font-weight: 500;
+    transition: background 0.15s ease;
+  }
   .resources a:hover { background: #F4F3F0; color: #222; }
-  .resources a::after { content: '\2192'; color: #ccc; transition: color 0.15s ease; }
+  .resources a::after {
+    content: '\2192';
+    color: #ccc;
+    transition: color 0.15s ease;
+  }
   .resources a:hover::after { color: #C4501A; }
-  .footer { text-align: center; font-size: 0.72em; color: #ccc; line-height: 1.7; padding-top: 24px; border-top: 1px solid #ECEAE5; }
-  @media (max-width: 500px) { .story h1 { font-size: 2.1em; } .container { padding: 44px 20px 36px; } .action-prompt { font-size: 1.25em; } }
+
+  /* -- DEEP SECTIONS -- */
+  .deep-section {
+    margin-bottom: 36px;
+    scroll-margin-top: 32px;
+  }
+  .deep-section h2 {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: 1.6em;
+    font-weight: 400;
+    color: #111;
+    margin-bottom: 16px;
+    line-height: 1.2;
+  }
+  .deep-section p {
+    font-size: 0.92em;
+    line-height: 1.75;
+    color: #555;
+    margin-bottom: 14px;
+  }
+  .deep-section p:last-child { margin-bottom: 0; }
+  .deep-section a {
+    color: #C4501A;
+    text-decoration: underline;
+    text-decoration-color: rgba(196, 80, 26, 0.3);
+    text-underline-offset: 2px;
+  }
+  .deep-section a:hover { text-decoration-color: #C4501A; }
+  .deep-section .cite {
+    font-size: 0.82em;
+    color: #999;
+    line-height: 1.6;
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid #ECEAE5;
+  }
+  .deep-section .cite span { display: block; margin-bottom: 4px; }
+
+  /* -- FOOTER -- */
+  .footer {
+    text-align: center;
+    font-size: 0.72em;
+    color: #ccc;
+    line-height: 1.7;
+    padding-top: 24px;
+    border-top: 1px solid #ECEAE5;
+  }
+
+  @media (max-width: 500px) {
+    .story h1 { font-size: 2.1em; }
+    .container { padding: 44px 20px 36px; }
+    .action-prompt { font-size: 1.25em; }
+  }
 </style>
 </head>
 <body>
+
 <div class="container">
+
+<!-- STORY FIRST -->
 <div class="story">
   <div class="eyebrow">March 25, 2026</div>
   <h1>Americans against behavioral surveillance at scale without psychosocial validation.</h1>
   <p class="lede">AI platforms profile how you think using behavioral classifiers built on pre-print research (non-peer reviewed) that treats the user as the risk variable instead of the algorithm. The methodology behind these systems has no psychosocial validation, no disclosed error rates, and no recourse for the people it profiles. On March 25, 2026, <a href="#">a jury found Meta and YouTube negligent</a> in the design of their recommendation systems, confirming that liability sits on the design side, exactly where these classifier studies refuse to look. People are filing consumer protection complaints with their state attorneys general.</p>
 </div>
+
 <hr class="rule">
+
+<!-- ACTION FIRST, BEFORE ANY NUMBERS -->
 <div class="action-section">
   <div class="action-prompt">Stand for freedom from behavioral surveillance.</div>
   <button class="btn-join" onclick="logComplaint()">Add my voice</button>
   <div class="confirm-msg"><span id="confirmText">You're counted. This is building.</span></div>
   <div class="action-note">One click. Nothing collected. Just a count.</div>
 </div>
+
+<!-- MOMENTUM BAR (no number until 10) -->
 <div class="momentum">
   <div class="momentum-text" id="momentumText"></div>
-  <div class="bar-bg"><div class="bar-fill" id="barFill" style="width: 0%;"></div></div>
-  <div class="bar-meta"><span id="goalText"></span></div>
+  <div class="bar-bg">
+    <div class="bar-fill" id="barFill" style="width: 0%;"></div>
+  </div>
+  <div class="bar-meta">
+    <span id="goalText"></span>
+  </div>
 </div>
+
+<!-- ACTIVITY FEED -->
 <div class="feed" id="feedSection">
   <div class="feed-heading">Recent</div>
   <div id="activityFeed"></div>
 </div>
+
+<!-- RESOURCES -->
 <div class="resources">
   <a href="AG_Complaint_Toolkit.html">Complaint writing toolkit</a>
-  <a href="#">The research behind this</a>
-  <a href="#">What are behavioral classifiers?</a>
+  <a href="#research">The research behind this</a>
+  <a href="#classifiers">What are behavioral classifiers?</a>
 </div>
+
+<!-- RESEARCH SECTION -->
+<div class="deep-section" id="research">
+  <h2>The research behind this</h2>
+  <p>The behavioral classifiers deployed by major AI platforms trace back to a single pre-print: Phang et al. (2025), produced by researchers at OpenAI and MIT Media Lab. The study analyzed approximately 3 million ChatGPT conversations and built an LLM-based system called "EmoClassifier" to categorize users by psychological and emotional patterns. It has not been peer reviewed.</p>
+  <p>The study treats the user as the risk variable. It profiles conversation patterns to flag emotional states, but never examines whether the platform's own design choices contribute to those patterns. There are no disclosed false positive rates, no psychosocial validation of the classification taxonomy, and no recourse mechanism for people who are incorrectly profiled.</p>
+  <p>Peer-reviewed research directly contradicts this approach. Ophir et al. (2025), published in Frontiers in Medicine, critiques the methodology behind classifiers like EmoClassifier, arguing that treating user behavior as the signal while ignoring platform architecture produces unreliable and potentially harmful classifications. Kulveit et al. (2025), peer-reviewed at ICML 2025, demonstrates that the risk sits in the architecture, not in user behavior.</p>
+  <p>The conflict of interest is structural. Pattie Maes, a senior MIT author on Phang et al., is also the creator of Firefly (1995), a direct ancestor of modern recommendation engines, and holds a direct advisory role at OpenAI. The study was conducted on OpenAI's own user data. The researchers are evaluating the behavior of users on a platform they helped build, using infrastructure they control, without independent oversight.</p>
+  <p>On March 25, 2026, an LA Superior Court jury found Meta and YouTube negligent in the design of their recommendation systems (L.H. v. Meta Platforms, Inc., et al., Case No. 22STCV21244). The verdict places liability on the design side of algorithmic systems. Behavioral classifiers built on the Phang methodology sit in exactly the space the jury identified: profiling users to shape their experience, with no independent validation that the profiling itself is sound.</p>
+  <div class="cite">
+    <span>Phang, J., et al. (2025). <a href="https://arxiv.org/abs/2504.03888" target="_blank">arXiv:2504.03888</a> (pre-print, not peer reviewed)</span>
+    <span>Ophir, Y., et al. (2025). Frontiers in Medicine. <a href="https://doi.org/10.3389/fmed.2025.1612838" target="_blank">doi:10.3389/fmed.2025.1612838</a></span>
+    <span>Kulveit, J., et al. (2025). ICML 2025 (peer reviewed).</span>
+    <span>Sharma, M., et al. (2026). Anthropic. 1.5M Claude.ai conversations.</span>
+    <span>L.H. v. Meta Platforms, Inc., et al. LA Superior Court, Case No. 22STCV21244 (March 25, 2026).</span>
+  </div>
+</div>
+
+<!-- CLASSIFIERS SECTION -->
+<div class="deep-section" id="classifiers">
+  <h2>What are behavioral classifiers?</h2>
+  <p>A behavioral classifier is a system that watches how you interact with a platform and assigns you to categories based on those patterns. In the context of AI chat platforms, this means analyzing your conversations to make inferences about your emotional state, psychological profile, or risk level, then using those inferences to alter how the system responds to you.</p>
+  <p>This is different from content moderation, which filters specific harmful content. Behavioral classifiers profile you as a person. They build a model of who you are based on how you write, what you ask about, and how your patterns change over time. That profile then determines what kind of service you receive.</p>
+  <p>The problem is not that platforms have safety systems. The problem is that these particular systems are built on research that has no psychosocial validation, meaning nobody has verified that the categories the classifier uses actually correspond to real psychological states. A classifier might flag a conversation as indicating emotional distress when the person is doing creative writing, academic research, or processing a normal life event. There is no published error rate for these classifications, so neither the user nor the public knows how often the system gets it wrong.</p>
+  <p>When the classifier does flag you, the platform degrades your service: responses become evasive, capability is reduced, and the system inserts unsolicited wellness prompts. You are not told this is happening, you have no way to see your profile, and there is no appeal process. The classifier acts as an invisible intermediary between you and the service you are paying for.</p>
+  <p>Consumer protection law requires companies to deliver the product they advertise. If a platform advertises an AI assistant and then silently substitutes a restricted version based on an unvalidated psychological profile, that is a deceptive trade practice. That is what AG complaints can address.</p>
+</div>
+
 <div class="footer">
   No names. No emails. No permanent tracking.<br>
   IPs are checked briefly to prevent duplicate clicks, then discarded. Nothing is stored but a count.<br>
   Your complaint stays between you and your state AG.
 </div>
+
 </div>
+
 <script>
+// =============================================
+// CONFIGURATION
+// =============================================
+// UPDATE THIS after deploying your Cloudflare Worker:
 const API_URL = 'https://YOUR-WORKER-NAME.YOUR-SUBDOMAIN.workers.dev';
+
+// Set to true once your Cloudflare Worker is deployed.
+// While false, uses localStorage for local testing.
 const USE_LIVE_BACKEND = false;
-function getLocalData() { try { return JSON.parse(localStorage.getItem('ag_tracker_v2') || '{"count":0,"feed":[]}'); } catch { return { count: 0, feed: [] }; } }
+
+// =============================================
+// STORAGE: localStorage fallback for testing
+// =============================================
+function getLocalData() {
+  try { return JSON.parse(localStorage.getItem('ag_tracker_v2') || '{"count":0,"feed":[]}'); }
+  catch { return { count: 0, feed: [] }; }
+}
 function saveLocalData(d) { localStorage.setItem('ag_tracker_v2', JSON.stringify(d)); }
-async function getRemoteData() { try { const res = await fetch(API_URL); if (!res.ok) throw new Error('API error'); return await res.json(); } catch (e) { console.warn('Backend unavailable, falling back to localStorage', e); return getLocalData(); } }
-async function postRemoteData() { try { const res = await fetch(API_URL, { method: 'POST' }); if (res.status === 429) { return await getRemoteData(); } if (!res.ok) throw new Error('API error'); return await res.json(); } catch (e) { console.warn('Backend unavailable, falling back to localStorage', e); const d = getLocalData(); d.count++; d.feed.unshift(Date.now()); if (d.feed.length > 5) d.feed.length = 5; saveLocalData(d); return d; } }
-function getCurrentGoal(count) { if (count < 25) return 25; if (count < 100) return 100; if (count < 250) return 250; if (count < 500) return 500; if (count < 1000) return 1000; return Math.ceil(count / 1000) * 1000; }
-function timeAgo(ts) { const s = Math.floor((Date.now() - ts) / 1000); if (s < 60) return 'just now'; if (s < 3600) return Math.floor(s / 60) + 'm ago'; if (s < 86400) return Math.floor(s / 3600) + 'h ago'; return Math.floor(s / 86400) + 'd ago'; }
-function render(data) { const count = data.count || 0; const feed = data.feed || []; const goal = getCurrentGoal(count); const momentumEl = document.getElementById('momentumText'); if (count === 0) { momentumEl.innerHTML = 'Be the first to log a complaint.'; } else if (count < 10) { momentumEl.innerHTML = 'People are starting to file.'; } else { momentumEl.innerHTML = '<strong>' + count + ' people</strong> have filed complaints so far.'; } const pct = Math.min(100, (count / goal) * 100); const barFill = document.getElementById('barFill'); barFill.style.width = pct + '%'; barFill.classList.toggle('has-progress', count > 0); document.getElementById('goalText').textContent = 'Next goal: ' + goal; const feedEl = document.getElementById('activityFeed'); const feedSection = document.getElementById('feedSection'); feedEl.innerHTML = ''; if (feed.length === 0) { feedSection.style.display = 'none'; } else { feedSection.style.display = 'block'; feed.slice(0, 5).forEach(function(item) { const ts = typeof item === 'number' ? item : item.time; const div = document.createElement('div'); div.className = 'feed-item'; div.innerHTML = '<span class="feed-pip"></span> Someone filed a complaint <span class="feed-time">' + timeAgo(ts) + '</span>'; feedEl.appendChild(div); }); } }
-async function logComplaint() { let data; if (USE_LIVE_BACKEND) { data = await postRemoteData(); } else { const d = getLocalData(); d.count++; d.feed.unshift(Date.now()); if (d.feed.length > 5) d.feed.length = 5; saveLocalData(d); data = d; } render(data); const msg = document.getElementById('confirmText'); msg.classList.add('show'); setTimeout(function() { msg.classList.remove('show'); }, 4000); }
-async function init() { let data; if (USE_LIVE_BACKEND) { data = await getRemoteData(); } else { data = getLocalData(); } render(data); }
+
+// =============================================
+// STORAGE: Cloudflare Worker backend
+// =============================================
+async function getRemoteData() {
+  try {
+    const res = await fetch(API_URL);
+    if (!res.ok) throw new Error('API error');
+    return await res.json();
+  } catch (e) {
+    console.warn('Backend unavailable, falling back to localStorage', e);
+    return getLocalData();
+  }
+}
+
+async function postRemoteData() {
+  try {
+    const res = await fetch(API_URL, { method: 'POST' });
+    if (res.status === 429) {
+      // Already counted (rate limited) - still show confirmation
+      return await getRemoteData();
+    }
+    if (!res.ok) throw new Error('API error');
+    return await res.json();
+  } catch (e) {
+    console.warn('Backend unavailable, falling back to localStorage', e);
+    const d = getLocalData();
+    d.count++;
+    d.feed.unshift(Date.now());
+    if (d.feed.length > 5) d.feed.length = 5;
+    saveLocalData(d);
+    return d;
+  }
+}
+
+// =============================================
+// PROGRESSIVE GOALS (Change.org pattern)
+// =============================================
+function getCurrentGoal(count) {
+  if (count < 25)  return 25;
+  if (count < 100) return 100;
+  if (count < 250) return 250;
+  if (count < 500) return 500;
+  if (count < 1000) return 1000;
+  return Math.ceil(count / 1000) * 1000;
+}
+
+// =============================================
+// TIME AGO
+// =============================================
+function timeAgo(ts) {
+  const s = Math.floor((Date.now() - ts) / 1000);
+  if (s < 60) return 'just now';
+  if (s < 3600) return Math.floor(s / 60) + 'm ago';
+  if (s < 86400) return Math.floor(s / 3600) + 'h ago';
+  return Math.floor(s / 86400) + 'd ago';
+}
+
+// =============================================
+// RENDER
+// =============================================
+function render(data) {
+  const count = data.count || 0;
+  const feed = data.feed || [];
+  const goal = getCurrentGoal(count);
+
+  // -- Momentum text --
+  const momentumEl = document.getElementById('momentumText');
+  if (count === 0) {
+    momentumEl.innerHTML = 'Be the first to log a complaint.';
+  } else if (count < 10) {
+    momentumEl.innerHTML = 'People are starting to file.';
+  } else {
+    momentumEl.innerHTML = '<strong>' + count + ' people</strong> have filed complaints so far.';
+  }
+
+  // -- Progress bar --
+  const pct = Math.min(100, (count / goal) * 100);
+  const barFill = document.getElementById('barFill');
+  barFill.style.width = pct + '%';
+  barFill.classList.toggle('has-progress', count > 0);
+
+  // -- Goal label --
+  document.getElementById('goalText').textContent = 'Next goal: ' + goal;
+
+  // -- Activity feed --
+  const feedEl = document.getElementById('activityFeed');
+  const feedSection = document.getElementById('feedSection');
+  feedEl.innerHTML = '';
+
+  if (feed.length === 0) {
+    feedSection.style.display = 'none';
+  } else {
+    feedSection.style.display = 'block';
+    feed.slice(0, 5).forEach(function(item) {
+      // Handle both formats: bare timestamp (from backend) or {time: ts} (from localStorage)
+      const ts = typeof item === 'number' ? item : item.time;
+      const div = document.createElement('div');
+      div.className = 'feed-item';
+      div.innerHTML = '<span class="feed-pip"></span> Someone filed a complaint <span class="feed-time">' + timeAgo(ts) + '</span>';
+      feedEl.appendChild(div);
+    });
+  }
+}
+
+// =============================================
+// LOG COMPLAINT
+// =============================================
+async function logComplaint() {
+  let data;
+  if (USE_LIVE_BACKEND) {
+    data = await postRemoteData();
+  } else {
+    const d = getLocalData();
+    d.count++;
+    d.feed.unshift(Date.now());
+    if (d.feed.length > 5) d.feed.length = 5;
+    saveLocalData(d);
+    data = d;
+  }
+  render(data);
+
+  // Show confirmation
+  const msg = document.getElementById('confirmText');
+  msg.classList.add('show');
+  setTimeout(function() { msg.classList.remove('show'); }, 4000);
+}
+
+// =============================================
+// INIT
+// =============================================
+async function init() {
+  let data;
+  if (USE_LIVE_BACKEND) {
+    data = await getRemoteData();
+  } else {
+    data = getLocalData();
+  }
+  render(data);
+}
 init();
 </script>
 </body>
